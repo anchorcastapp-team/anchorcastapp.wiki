@@ -46,10 +46,10 @@ Or **[download the Windows installer](https://github.com/gbkeku/anchorcastapp/re
 ## 🔗 Links
 
 - **Website:** https://www.anchorcastapp.com
-- **Releases:** https://github.com/gbkeku/anchorcastapp/releases
-- **Issues / Support:** https://github.com/gbkeku/anchorcastapp/issues
-- **Contributing:** https://github.com/gbkeku/anchorcastapp/blob/main/CONTRIBUTING.md
-- **Changelog:** https://github.com/gbkeku/anchorcastapp/blob/main/CHANGELOG.md
+- **Releases:** https://github.com/anchorcastapp-team/anchorcastapp/releases
+- **Issues / Support:** https://github.com/anchorcastapp-team//anchorcastapp/issues
+- **Contributing:** https://github.com/anchorcastapp-team/anchorcastapp/blob/main/CONTRIBUTING.md
+- **Changelog:** https://github.com/anchorcastapp-team/anchorcastapp/blob/main/CHANGELOG.md
 
 ---
 
